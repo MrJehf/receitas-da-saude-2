@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --green-main: #5e6a40;
+  --blue-box: #0c1c2e;
+  --white: #ffffff;
+  --gold: #d4a017;
+  --gold-soft: #f6c02a;
+  --red: #e53935;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("../imagens/m1.webp") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--white);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--green-main);
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+.headline {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.headline span {
+  display: block;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.expire {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.offer-box {
+  background: var(--blue-box);
+  border-radius: 18px;
+  padding: 24px;
+}
+
+/* ================================
+   TÍTULO PRODUTO
+================================ */
+
+.product-title {
+  margin-bottom: 18px;
+}
+
+.product-title span {
+  display: block;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.product-title .line2 {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 16px;
+}
+
+.product-title .plus {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.product-title .line3 {
+  color: var(--gold);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 24px;
+  margin-bottom: -20px;
+}
+
+/* ================================
+   IMAGEM
+================================ */
+
+.product-image {
+  width: 100%;
+  max-width: 340px;
+  margin: 18px auto;
+  border-radius: 10px;
+  margin-bottom: -10px;
+}
+
+/* ================================
+   LISTA DE BÔNUS
+================================ */
+
+.bonus-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  text-align: left;
+}
+
+.bonus-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+  background: var(--gold-soft);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* ================================
+   PREÇO
+================================ */
+
+.price {
+  margin: 12px 0 6px;
+}
+
+.old-price {
+  position: relative;
+  font-size: 20px;
+}
+
+.old-price strong {
+  font-size: 22px;
+}
+
+.curve-x {
+  position: absolute;
+  width: 100px;
+  height: 20px;
+  border-top: 3px solid var(--red);
+  border-radius: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.5;
+}
+
+.curve-x.one {
+  top: 14px;
+  transform: translateX(-50%) rotate(-26deg);
+}
+
+.curve-x.two {
+  top: 18px;
+  transform: translateX(-50%) rotate(26deg);
+}
+
+.new-price {
+  margin-top: -8px;
+  font-size: 66px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+/* ================================
+   CTA (CORRIGIDO PARA <a>)
+================================ */
+
+.cta {
+  margin-top: 0;
+  width: 100%;
+  padding: 14px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--white);
+  background: #2ecc71;
+
+  /* 🔒 RESET DE LINK */
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  line-height: normal;
+
+  border: none;
+  border-radius: 22px;
+  cursor: pointer;
+
+  animation: pulse 1.4s infinite;
+}
+
+/* remove estados de link */
+.cta:visited,
+.cta:hover,
+.cta:active {
+  color: var(--white);
+  text-decoration: none;
+}
+
+/* ================================
+   ANIMAÇÃO
+================================ */
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
